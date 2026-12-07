@@ -40,9 +40,9 @@
   },
   "devDependencies": {
     "typescript": "7.0.2",
-    "@types/bun": "1.4.3",
-    "@biomejs/biome": "2.5.15",
-    "knip": "6.42.0",
+    "@types/bun": "1.4.5",
+    "@biomejs/biome": "2.6.9",
+    "knip": "6.49.0",
     "@xterm/headless": "6.0.0"
   },
   "patchedDependencies": {
