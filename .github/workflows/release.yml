@@ -80,7 +80,7 @@ jobs:
           brew install therealhieu/tap/so
           test "$(so --version)" = "so $V"
       # The newest 24.x security release, not the image's preinstalled Node.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
           check-latest: true
@@ -128,7 +128,7 @@ jobs:
           no-cache: true
       # npm 11.5.1+ publishes through trusted publishing (OIDC).
       # check-latest takes the newest 24.x security release, not the runner's cached one.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
           check-latest: true
